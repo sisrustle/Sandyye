@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vote for Sandeep Chettri — IG Style Demo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:Poppins,system-ui,Segoe UI,Roboto,Arial}
+    body{
+      background:radial-gradient(circle at 20% 20%,#feda75,#dd2a7b,#8134af,#515bd4);
+      background-size:200% 200%;
+      animation:bgshift 8s ease-in-out infinite alternate;
+      color:#fff;display:flex;justify-content:center;align-items:center;
+      min-height:100vh;padding:20px;
+    }
+    @keyframes bgshift{to{background-position:80% 80%}}
+    .card{
+      background:rgba(255,255,255,0.08);
+      backdrop-filter:blur(10px);
+      border:1px solid rgba(255,255,255,0.15);
+      border-radius:20px;
+      padding:40px 30px;
+      max-width:420px;width:100%;
+      box-shadow:0 20px 60px rgba(0,0,0,0.4);
+      text-align:center;
+      transition:transform .4s ease;
+    }
+    .card:hover{transform:translateY(-6px)}
+    h1{font-size:26px;margin-bottom:8px;font-weight:800}
+    p{font-size:15px;opacity:0.9;margin-bottom:25px}
+    .vote-btn{
+      display:inline-block;
+      margin-top:10px;
+      background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af,#515bd4);
+      background-size:300% 100%;
+      animation:gradientMove 5s linear infinite;
+      color:#fff;font-weight:800;text-decoration:none;
+      padding:14px 26px;border-radius:14px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.3);
+      transition:transform .2s ease;
+    }
+    .vote-btn:hover{transform:scale(1.05)}
+    @keyframes gradientMove{to{background-position:100% 0}}
+    footer{margin-top:20px;font-size:12px;opacity:0.7}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Sandeep Chettri</h1>
+    <p>Vote now to show your support! This fan demo uses an Instagram-inspired design.</p>
+
+    <a href="https://intended-realty-runner-halo.trycloudflare.com" target="_blank" rel="noopener noreferrer" class="vote-btn">Click here to vote</a>
+
+    <footer>Fan demo page — not affiliated with Instagram or BGMI.</footer>
+  </div>
+</body>
+</html>
